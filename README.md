@@ -4,8 +4,9 @@ MindTrace is a local, explainable logic workspace. It uses only Python's standar
 
 ## Run
 
+Open a terminal in the cloned repository folder and run:
+
 ```powershell
-cd work/mindtrace
 python app.py
 ```
 
